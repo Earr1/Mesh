@@ -1,0 +1,6 @@
+{
+  "name": "Mesh",
+  "description": "A simple offline app to send messages and files to friends nearby using Bluetooth or Wi-Fi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
